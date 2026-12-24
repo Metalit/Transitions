@@ -1,7 +1,7 @@
 #include "settings.hpp"
 
 #include "main.hpp"
-#include "bsml/shared/BSML-Lite.hpp"
+#include "bsml/BSML-Lite.hpp"
 
 #include "HMUI/Touchable.hpp"
 #include "UnityEngine/UI/LayoutElement.hpp"

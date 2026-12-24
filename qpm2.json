@@ -1,0 +1,100 @@
+{
+  "configVersion": "2.0.0",
+  "id": "transitions",
+  "version": "1.2.4",
+  "additionalData": {
+    "url": "https://github.com/Metalit/Transitions",
+    "description": "Speed up or remove boring transitions in the game",
+    "author": "Metalit"
+  },
+  "workspace": {
+    "ndk": "^30.0.16248370",
+    "toolchainOut": "toolchain.json",
+    "cmake": true,
+    "outBinaries": [
+      "build/libtransitions.so"
+    ],
+    "scripts": {
+      "build": [
+        "python ./extern/includes/mod-scripts/build.py $0:?"
+      ],
+      "copy": [
+        "python ./extern/includes/mod-scripts/cpy.py $0:?"
+      ],
+      "debug": [
+        "python ./extern/includes/mod-scripts/debug.py $0:?"
+      ],
+      "log": [
+        "python ./extern/includes/mod-scripts/log.py $0:?"
+      ],
+      "profile": [
+        "python ./extern/includes/mod-scripts/profile.py $0:?"
+      ],
+      "restart": [
+        "python ./extern/includes/mod-scripts/restart.py $0:?"
+      ],
+      "qmod": [
+        "qpm2 qmod zip"
+      ]
+    }
+  },
+  "sharedDirectory": "shared",
+  "dependenciesDirectory": "extern",
+  "dependencies": {
+    "beatsaber-hook": {
+      "versionRange": "^10.1.0",
+      "qmod": "required"
+    },
+    "bs-cordl": {
+      "versionRange": "^4700.0.0",
+      "qmod": "none"
+    },
+    "bsml": {
+      "versionRange": "^0.7.1",
+      "qmod": "required"
+    },
+    "custom-types": {
+      "versionRange": "^1.1.1",
+      "qmod": "required"
+    },
+    "flamingo": {
+      "versionRange": "^1.3.4",
+      "qmod": "required"
+    },
+    "paper2_scotland2": {
+      "versionRange": "^4.9.0",
+      "qmod": "required"
+    },
+    "reflectcpp": {
+      "versionRange": "^0.27.1",
+      "qmod": "required"
+    },
+    "tinyxml2": {
+      "versionRange": "^10.0.0",
+      "qmod": "required"
+    }
+  },
+  "devDependencies": {
+    "config-utils": {
+      "versionRange": "^3.2.1",
+      "qmod": "none"
+    },
+    "mod-scripts": {
+      "versionRange": "^1.1.0",
+      "qmod": "none"
+    },
+    "scotland2": {
+      "versionRange": "^0.2.0",
+      "qmod": "none"
+    }
+  },
+  "qmod": {
+    "id": "transitions",
+    "template": "mod.template.json",
+    "output": "Transitions.qmod",
+    "searchDirs": [
+      "build",
+      "extern/libs"
+    ]
+  }
+}
