@@ -1,6 +1,6 @@
 #pragma once
 
-#include "config-utils/shared/config-utils.hpp"
+#include "config-utils/config-utils.hpp"
 
 #include "HMUI/ViewController.hpp"
 

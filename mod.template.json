@@ -1,18 +1,18 @@
 {
   "_QPVersion": "1.1.0",
-  "name": "${mod_name}",
+  "name": "Transitions",
   "id": "${mod_id}",
   "author": "Metalit",
   "version": "${version}",
   "modloader": "Scotland2",
   "packageId": "com.beatgames.beatsaber",
-  "packageVersion": "1.45.0_26420",
+  "packageVersion": "1.47.0_38915",
   "description": "Speed up or remove boring transitions in the game",
   "coverImage": "cover.png",
   "dependencies": [],
   "modFiles": [],
   "lateModFiles": [
-    "${binary}"
+    "libtransitions.so"
   ],
   "libraryFiles": [],
   "fileCopies": [],
