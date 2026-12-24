@@ -87,7 +87,7 @@
     },
     "devDependencies": {
       "config-utils": {
-        "versionRange": "^3.2.0",
+        "versionRange": "^3.2.1",
         "qmod": "none"
       },
       "mod-scripts": {
@@ -129,8 +129,8 @@
       "restoredEnv": {}
     },
     "config-utils": {
-      "restoredVersion": "3.2.0",
-      "qpkgChecksum": "750ea838a7d9e4b63898708510ec93e52cbda0fa7ba855e2d72d6c8b6353aee1",
+      "restoredVersion": "3.2.1",
+      "qpkgChecksum": "7e6af6b4926b028b18afe947741cd2765272b76d761f75470537a4e86472c842",
       "restoredBinaries": [],
       "restoredEnv": {}
     },

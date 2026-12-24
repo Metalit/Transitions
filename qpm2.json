@@ -76,7 +76,7 @@
   },
   "devDependencies": {
     "config-utils": {
-      "versionRange": "^3.2.0",
+      "versionRange": "^3.2.1",
       "qmod": "none"
     },
     "mod-scripts": {
